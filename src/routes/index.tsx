@@ -219,7 +219,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden pb-24 pt-36 sm:pt-44 lg:pb-32 lg:pt-48"
+      className="relative grid min-h-[calc(100vh-6.5rem)] place-items-center overflow-hidden pb-24 pt-36 sm:pt-44 lg:pb-32 lg:pt-48"
     >
       {/* backdrop */}
       <div
@@ -236,8 +236,8 @@ function Hero() {
         }}
       />
 
-      <div className="relative mx-auto max-w-6xl px-4">
-        <div className="flex w-full flex-col items-center text-center">
+      <div className="relative mx-auto flex w-full max-w-6xl justify-center px-4">
+        <div className="flex w-full max-w-2xl flex-col items-center text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -294,7 +294,7 @@ function Hero() {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a
-              href="/cv/Nicanor_Madziko_CV.pdf"
+              href="/cv/Nicanor_Madziko_digital_marketing_CV.pdf"
               download
               className="inline-flex items-center justify-center rounded-full border border-border/70 bg-transparent px-6 py-3 text-sm font-semibold text-[color:var(--gold)] transition-colors hover:border-[color:var(--gold)]/40 hover:bg-[color:var(--gold)]/10"
             >
