@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "nicanor-s-premium-portfolio.vercel.app"
+        }
+      ],
+      "destination": "https://nicanor-madziko-portfolio.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
