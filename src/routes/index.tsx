@@ -237,7 +237,7 @@ function Hero() {
       />
 
       <div className="relative mx-auto max-w-6xl px-4">
-        <div>
+        <div className="flex w-full flex-col items-center text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -254,7 +254,7 @@ function Hero() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.05 }}
-            className="font-display text-5xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl"
+            className="mx-auto w-full text-center font-display text-5xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl"
           >
             Nicanor <br className="hidden sm:block" />
             <span className="text-gradient-gold">Madziko</span>
@@ -264,7 +264,7 @@ function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.15 }}
-            className="mt-5 max-w-xl text-base font-medium text-foreground/80 sm:text-lg"
+            className="mt-5 mx-auto w-full max-w-xl text-center text-base font-medium text-foreground/80 sm:text-lg"
           >
             Digital Marketing Specialist
           </motion.p>
@@ -273,7 +273,7 @@ function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.25 }}
-            className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg"
+            className="mt-5 mx-auto w-full max-w-xl text-center text-base leading-relaxed text-muted-foreground sm:text-lg"
           >
             Digital Marketing Specialist focused on creating engaging campaigns,
             improving online visibility, and helping businesses achieve measurable growth.
@@ -284,7 +284,7 @@ function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.35 }}
-            className="mt-8 flex flex-wrap items-center gap-3"
+            className="mt-8 flex flex-wrap items-center justify-center gap-3"
           >
             <a
               href="#projects"
