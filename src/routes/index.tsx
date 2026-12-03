@@ -295,7 +295,7 @@ function Hero() {
             </a>
             <a
               href="/cv/Nicanor_Madziko_digital_marketing_CV.pdf"
-              download
+              download="Nicanor Madziko digital marketing CV.pdf"
               className="inline-flex items-center justify-center rounded-full border border-border/70 bg-transparent px-6 py-3 text-sm font-semibold text-[color:var(--gold)] transition-colors hover:border-[color:var(--gold)]/40 hover:bg-[color:var(--gold)]/10"
             >
               Download CV
