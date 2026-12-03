@@ -152,9 +152,6 @@ function Navbar({
           }`}
         >
           <a href="#home" className="flex items-center gap-2 pl-2">
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-[image:var(--gradient-gold)] text-sm font-bold text-black shadow-[var(--shadow-glow)]">
-              NM
-            </span>
             <span className="hidden font-display text-sm font-semibold sm:block">
               Nicanor Madziko
             </span>
